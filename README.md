@@ -19,10 +19,6 @@ React, Flask, PostgreSQL. Also: Vite, SQLAlchemy and Flask-Migrate, JWT auth, Cl
 
 Authentication (sign up, login, protected routes), user profile and profile editing, profile photo upload with Cloudinary, account deletion, the progress endpoints, and the progress photo gallery (model, endpoints and upload). Based on my commits in the repository; the rest was built by my teammates.
 
-## Screenshots
-
-[CAPTURA]
-
 ## Run it locally
 
 Requirements: Python 3.13, Pipenv, Node.js, PostgreSQL.
